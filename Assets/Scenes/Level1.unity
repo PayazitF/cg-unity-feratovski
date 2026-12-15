@@ -390,6 +390,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 358088455}
+  - component: {fileID: 358088456}
   m_Layer: 0
   m_Name: Wheel_RL
   m_TagString: Untagged
@@ -414,6 +415,19 @@ Transform:
   - {fileID: 37744071}
   m_Father: {fileID: 47520890}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &358088456
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 358088454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1951fb3fd441f08408c76714717cf272, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WheelSpin
+  degreesPerSecond: 360
 --- !u!1 &522662239
 GameObject:
   m_ObjectHideFlags: 0
@@ -537,6 +551,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 548581229}
+  - component: {fileID: 548581230}
   m_Layer: 0
   m_Name: Wheel_FL
   m_TagString: Untagged
@@ -561,6 +576,19 @@ Transform:
   - {fileID: 1305307050}
   m_Father: {fileID: 47520890}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &548581230
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 548581228}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1951fb3fd441f08408c76714717cf272, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WheelSpin
+  degreesPerSecond: 360
 --- !u!1 &752948595
 GameObject:
   m_ObjectHideFlags: 0
@@ -1025,6 +1053,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1148681846}
+  - component: {fileID: 1148681847}
   m_Layer: 0
   m_Name: Wheel_FR
   m_TagString: Untagged
@@ -1049,6 +1078,19 @@ Transform:
   - {fileID: 1143875567}
   m_Father: {fileID: 47520890}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1148681847
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1148681845}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1951fb3fd441f08408c76714717cf272, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WheelSpin
+  degreesPerSecond: 360
 --- !u!1 &1305307049
 GameObject:
   m_ObjectHideFlags: 0
@@ -1619,6 +1661,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2101649614}
+  - component: {fileID: 2101649615}
   m_Layer: 0
   m_Name: Wheel_RR
   m_TagString: Untagged
@@ -1643,6 +1686,19 @@ Transform:
   - {fileID: 1852544087}
   m_Father: {fileID: 47520890}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2101649615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2101649613}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1951fb3fd441f08408c76714717cf272, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WheelSpin
+  degreesPerSecond: 360
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
