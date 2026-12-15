@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Rigidbody))]
 public class CarController : MonoBehaviour
 {
-    [SerializeField] private float acceleration = 15f;
+    [SerializeField] private float acceleration = 25f;
     [SerializeField] private float maxForwardSpeed = 8f;
     [SerializeField] private float maxReverseSpeed = 4f;
     [SerializeField] private float steerDegreesPerSecond = 100f;

@@ -1,0 +1,55 @@
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using TMPro;
+
+public class GameManager : MonoBehaviour
+{
+    public static GameManager Instance { get; private set; }
+
+    [SerializeField] private GameObject resultPanel;
+    [SerializeField] private TMP_Text resultText;
+    [SerializeField] private float timeLimit = 0f; // seconds; 0 means no limit
+
+    public float ElapsedTime { get; private set; }
+    public float TimeLimit => timeLimit;
+    public bool IsPlaying { get; private set; } = true;
+
+    void Awake()
+    {
+        Instance = this;
+        Time.timeScale = 1f;
+        if (resultPanel != null) resultPanel.SetActive(false);
+    }
+
+    void Update()
+    {
+        if (!IsPlaying) return;
+
+        ElapsedTime += Time.deltaTime;
+        if (timeLimit > 0f && ElapsedTime >= timeLimit)
+            ShowResult(0, 0, "Time's up!");
+    }
+
+    public void ShowResult(int score, int stars, string message = "")
+    {
+        if (!IsPlaying) return;
+        IsPlaying = false;
+
+        string starText = new string('*', stars) + new string('-', 3 - stars);
+        resultText.text = $"{message}\nScore: {score}\nStars: {starText}\nTime: {ElapsedTime:F1} s";
+        resultPanel.SetActive(true);
+        Time.timeScale = 0f; // freeze physics and gameplay while the result screen is shown
+    }
+
+    public void Restart()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
+    }
+
+    public void QuitGame()
+    {
+        Application.Quit();
+        Debug.Log("Quit requested (does nothing in the editor).");
+    }
+}

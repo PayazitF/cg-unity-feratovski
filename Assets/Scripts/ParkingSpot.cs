@@ -33,6 +33,7 @@ public class ParkingSpot : MonoBehaviour
     void Update()
     {
         if (carBody == null) return;
+        if (GameManager.Instance != null && !GameManager.Instance.IsPlaying) return;
 
         Keyboard kb = Keyboard.current;
         if (kb == null) return;
@@ -68,5 +69,7 @@ public class ParkingSpot : MonoBehaviour
         int stars = score >= 85f ? 3 : (score >= 60f ? 2 : 1);
 
         Debug.Log($"Score: {score} | Stars: {stars} | Distance: {distance:F2} m | Angle: {angle:F1} deg | Hits: {collisions}");
+        if (GameManager.Instance != null)
+            GameManager.Instance.ShowResult((int)score, stars, "Parked!");
     }
 }
