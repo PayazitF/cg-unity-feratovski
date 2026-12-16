@@ -9,6 +9,7 @@ public class GameManager : MonoBehaviour
     [SerializeField] private GameObject resultPanel;
     [SerializeField] private TMP_Text resultText;
     [SerializeField] private float timeLimit = 0f; // seconds; 0 means no limit
+    [SerializeField] private AudioClip successClip;
 
     public float ElapsedTime { get; private set; }
     public float TimeLimit => timeLimit;
@@ -34,6 +35,8 @@ public class GameManager : MonoBehaviour
     {
         if (!IsPlaying) return;
         IsPlaying = false;
+        if (successClip != null && Camera.main != null)
+            AudioSource.PlayClipAtPoint(successClip, Camera.main.transform.position);
 
         string starText = new string('*', stars) + new string('-', 3 - stars);
         resultText.text = $"{message}\nScore: {score}\nStars: {starText}\nTime: {ElapsedTime:F1} s";
