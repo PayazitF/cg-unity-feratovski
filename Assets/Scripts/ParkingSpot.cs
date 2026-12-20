@@ -67,6 +67,8 @@ public class ParkingSpot : MonoBehaviour
         score = Mathf.Clamp(Mathf.Round(score), 0f, 100f);
 
         int stars = score >= 85f ? 3 : (score >= 60f ? 2 : 1);
+        // Every crash costs one star, but a successful park keeps at least one.
+        stars = Mathf.Max(1, stars - collisions);
 
         Debug.Log($"Score: {score} | Stars: {stars} | Distance: {distance:F2} m | Angle: {angle:F1} deg | Hits: {collisions}");
         if (GameManager.Instance != null)

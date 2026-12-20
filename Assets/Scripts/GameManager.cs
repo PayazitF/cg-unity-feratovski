@@ -28,13 +28,14 @@ public class GameManager : MonoBehaviour
 
         ElapsedTime += Time.deltaTime;
         if (timeLimit > 0f && ElapsedTime >= timeLimit)
-            ShowResult(0, 0, "Time's up!");
+            Fail("Time's up!");
     }
 
     public void ShowResult(int score, int stars, string message = "")
     {
         if (!IsPlaying) return;
         IsPlaying = false;
+
         if (successClip != null && Camera.main != null)
             AudioSource.PlayClipAtPoint(successClip, Camera.main.transform.position);
 
@@ -42,6 +43,16 @@ public class GameManager : MonoBehaviour
         resultText.text = $"{message}\nScore: {score}\nStars: {starText}\nTime: {ElapsedTime:F1} s";
         resultPanel.SetActive(true);
         Time.timeScale = 0f; // freeze physics and gameplay while the result screen is shown
+    }
+
+    public void Fail(string message)
+    {
+        if (!IsPlaying) return;
+        IsPlaying = false;
+
+        resultText.text = $"{message}\nTry again!";
+        resultPanel.SetActive(true);
+        Time.timeScale = 0f;
     }
 
     public void Restart()
