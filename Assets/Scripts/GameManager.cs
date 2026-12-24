@@ -14,6 +14,13 @@ public class GameManager : MonoBehaviour
     public float ElapsedTime { get; private set; }
     public float TimeLimit => timeLimit;
     public bool IsPlaying { get; private set; } = true;
+    public bool TimerRunning { get; private set; }
+
+    // Called by the intro camera when the flight ends, so the clock starts only when the player can drive.
+    public void BeginRun()
+    {
+        TimerRunning = true;
+    }
 
     void Awake()
     {
@@ -24,7 +31,7 @@ public class GameManager : MonoBehaviour
 
     void Update()
     {
-        if (!IsPlaying) return;
+        if (!IsPlaying || !TimerRunning) return;
 
         ElapsedTime += Time.deltaTime;
         if (timeLimit > 0f && ElapsedTime >= timeLimit)

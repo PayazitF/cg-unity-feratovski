@@ -732,7 +732,6 @@ GameObject:
   - component: {fileID: 47520890}
   - component: {fileID: 47520893}
   - component: {fileID: 47520892}
-  - component: {fileID: 47520891}
   - component: {fileID: 47520894}
   - component: {fileID: 47520897}
   - component: {fileID: 47520896}
@@ -765,23 +764,6 @@ Transform:
   - {fileID: 1519507684}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: -90.56, z: 0}
---- !u!114 &47520891
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 47520889}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06d3ff975a9ad1b488dc7832a833d54b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::CarController
-  acceleration: 10
-  maxForwardSpeed: 8
-  maxReverseSpeed: 4
-  steerDegreesPerSecond: 100
-  sidewaysGrip: 8
 --- !u!65 &47520892
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -842,10 +824,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 06d3ff975a9ad1b488dc7832a833d54b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CarController
-  acceleration: 25
+  acceleration: 20
   maxForwardSpeed: 8
   maxReverseSpeed: 4
-  steerDegreesPerSecond: 100
+  steerDegreesPerSecond: 80
   sidewaysGrip: 8
 --- !u!114 &47520895
 MonoBehaviour:
@@ -861,6 +843,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CollisionCounter
   hitClip: {fileID: 8300000, guid: d262b9159bf218b4bab940aa0f9417a3, type: 3}
   hitVolume: 1
+  maxHits: 2
+  hitCooldown: 1
 --- !u!114 &47520896
 MonoBehaviour:
   m_ObjectHideFlags: 0
