@@ -16499,7 +16499,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: e8d909e69e4b4a742871871001f015d0, type: 3}
       propertyPath: m_Name
-      value: Pedestrian2
+      value: Pedestrian
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -16532,8 +16532,8 @@ MonoBehaviour:
   pointA: {fileID: 1636722682}
   pointB: {fileID: 188146}
   car: {fileID: 47520890}
-  walkSpeed: 1.5
-  runSpeed: 4
+  walkSpeed: 0.8
+  runSpeed: 2.5
   fleeDistance: 6
   waitTime: 2
   turnSpeed: 6
@@ -16547,7 +16547,7 @@ Animator:
   m_GameObject: {fileID: 1155838589}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 9bdaf6f57f112874e9e430584dcfe0c2, type: 2}
+  m_Controller: {fileID: 9100000, guid: 8752133c72e3e6f4b8d31f5280c8ce37, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
