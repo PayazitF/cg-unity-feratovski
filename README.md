@@ -7,6 +7,7 @@ A single-level 3D car parking game for the Computer Graphics course (IBU, Skopje
 - **Play online (WebGL):** https://payazitf.github.io/cg-unity-feratovski/
 - **Download (Windows):** https://github.com/PayazitF/cg-unity-feratovski/releases/tag/v1.0
 - **Demo video:** https://youtu.be/cImjnAJx8j4
+- **Slides:** Documents/Safe City Parking Slides.pptx
 ## How to play
 
 | Key | Action |
