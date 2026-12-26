@@ -5,9 +5,8 @@ A single-level 3D car parking game for the Computer Graphics course (IBU, Skopje
 - **Author:** Payazit Feratovski
 - **Engine:** Unity 6.3 LTS (6000.3.26f1), Universal Render Pipeline
 - **Play online (WebGL):** https://payazitf.github.io/cg-unity-feratovski/
-- **Download (Windows):** see the v1.0 release on the Releases page of this repository
-- **Demo video:** TODO_ADD_LINK
-
+- **Download (Windows):** https://github.com/PayazitF/cg-unity-feratovski/releases/tag/v1.0
+- **Demo video:** https://youtu.be/cImjnAJx8j4
 ## How to play
 
 | Key | Action |
